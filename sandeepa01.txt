@@ -1,0 +1,43 @@
+<html>
+<head>
+  <title>Student Scores Table</title>
+</head>
+<body>
+  <table border="1" cellpadding="5" >
+    <tr>
+      <th>Student ID</th>
+      <th>Name</th>
+      <th>Math</th>
+      <th>Science</th>
+      <th>Total</th>
+    </tr>
+    <tr>
+      <td>001</td>
+      <td>Sandeepa</td>
+      <td>85</td>
+      <td>90</td>
+      <td>175</td>
+    </tr>
+    <tr>
+      <td>002</td>
+      <td>Nimal</td>
+      <td>78</td>
+      <td>82</td>
+      <td>160</td>
+    </tr>
+    <tr>
+      <td>003</td>
+      <td>Sunimal</td>
+      <td>92</td>
+      <td>88</td>
+      <td>180</td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center">Class Average</td>
+      <td>85</td>
+      <td>86.67</td>
+      <td>171.67</td>
+    </tr>
+  </table>
+</body>
+</html>
